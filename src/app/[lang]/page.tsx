@@ -248,6 +248,11 @@ function Career({ t }: { t: Dictionary["career"] }) {
                       {e.school} · <span className="font-mono tabular-nums">{e.period}</span>
                     </p>
                     <p className="mt-1.5 text-xs leading-relaxed text-secondary">{e.detail}</p>
+                    {e.file && (
+                      <a href={e.file.href} target="_blank" rel="noopener noreferrer" className="mt-1.5 inline-flex items-center gap-0.5 text-xs font-medium text-secondary underline-offset-4 hover:text-primary hover:underline">
+                        {e.file.label} <ArrowUpRight className="size-3" />
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>

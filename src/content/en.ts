@@ -199,6 +199,7 @@ export const en: Dictionary = {
         school: "UNOPAR (Universidade Norte do Paraná)",
         period: "Feb 2023 – Jun 2026 · completed",
         detail: "Web and mobile development, relational and non-relational databases, cloud, distributed systems, AI, testing and extension projects.",
+        file: { label: "View diploma", href: "/certificados/diploma-engenharia-de-software.pdf" },
       },
     ],
     languagesTitle: "Languages",
