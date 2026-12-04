@@ -240,11 +240,17 @@ function Career({ t }: { t: Dictionary["career"] }) {
           <div className="mt-8 grid max-w-md gap-6">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{t.educationTitle}</p>
-              <p className="mt-2 text-sm font-semibold text-primary">{t.education.title}</p>
-              <p className="text-xs text-muted">
-                {t.education.school} · <span className="font-mono tabular-nums">{t.education.period}</span>
-              </p>
-              <p className="mt-1.5 text-xs leading-relaxed text-secondary">{t.education.detail}</p>
+              <ul className="mt-2 grid gap-4">
+                {t.education.map((e) => (
+                  <li key={e.title}>
+                    <p className="text-sm font-semibold text-primary">{e.title}</p>
+                    <p className="text-xs text-muted">
+                      {e.school} · <span className="font-mono tabular-nums">{e.period}</span>
+                    </p>
+                    <p className="mt-1.5 text-xs leading-relaxed text-secondary">{e.detail}</p>
+                  </li>
+                ))}
+              </ul>
             </div>
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">{t.languagesTitle}</p>

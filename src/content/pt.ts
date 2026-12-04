@@ -100,7 +100,7 @@ export const pt: Dictionary = {
     stats: [
       { value: "5+", label: "anos de experiência" },
       { value: "6", label: "cargos, do estágio a AI Engineer" },
-      { value: "75", label: "certificados com PDF" },
+      { value: "76", label: "certificados com PDF" },
     ],
     roles: [
       {
@@ -188,12 +188,20 @@ export const pt: Dictionary = {
       },
     ],
     educationTitle: "Formação",
-    education: {
-      title: "Bacharelado em Engenharia de Software",
-      school: "UNOPAR (Universidade Norte do Paraná)",
-      period: "fev 2023 – jun 2026 · concluído",
-      detail: "Desenvolvimento web e mobile, bancos relacionais e não relacionais, nuvem, sistemas distribuídos, IA, testes e projetos de extensão.",
-    },
+    education: [
+      {
+        title: "Pós-graduação em Arquitetura de Software",
+        school: "UPF (Universidade de Passo Fundo)",
+        period: "dez 2026 – set 2027 · em andamento",
+        detail: "Especialização lato sensu de 360 h na área de computação e TIC.",
+      },
+      {
+        title: "Bacharelado em Engenharia de Software",
+        school: "UNOPAR (Universidade Norte do Paraná)",
+        period: "fev 2023 – jun 2026 · concluído",
+        detail: "Desenvolvimento web e mobile, bancos relacionais e não relacionais, nuvem, sistemas distribuídos, IA, testes e projetos de extensão.",
+      },
+    ],
     languagesTitle: "Idiomas",
     languages: ["Português (nativo)", "Inglês avançado (C1)", "Espanhol básico", "Alemão básico"],
   },
@@ -238,6 +246,7 @@ export const pt: Dictionary = {
     ],
     otherTitle: "Cursos e eventos",
     other: [
+      { title: "Workshop: UX/UI na Prática, como tomar decisões reais", issuer: "EBAC", date: "dez 2026", detail: "4 h", href: "/certificados/ebac-ux-ui-na-pratica.pdf", group: "events" },
       { title: "Workshop: Compartilhamento e Colaboração em Inteligência Cibernética", issuer: "Febraban", date: "abr 2026", detail: "2 h", href: "/certificados/febraban-inteligencia-cibernetica.pdf", group: "events" },
       { title: "Python: introdução, estruturas de dados e análise de dados", issuer: "UNOPAR · extensão", date: "2026", detail: "3 módulos · 40 h", files: [{ label: "Intro", href: "/certificados/unopar/introducao-a-linguagem-python.pdf" }, { label: "Estruturas", href: "/certificados/unopar/estruturas-de-dados-em-python.pdf" }, { label: "Análise", href: "/certificados/unopar/introducao-a-analise-de-dados-com-python.pdf" }], group: "uni" },
       { title: "Língua Espanhola I a IV", issuer: "UNOPAR · extensão", date: "2026", detail: "4 módulos · 240 h", files: [{ label: "I", href: "/certificados/unopar/lingua-espanhola-i.pdf" }, { label: "II", href: "/certificados/unopar/lingua-espanhola-ii.pdf" }, { label: "III", href: "/certificados/unopar/lingua-espanhola-iii.pdf" }, { label: "IV", href: "/certificados/unopar/lingua-espanhola-iv.pdf" }], group: "uni" },

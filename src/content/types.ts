@@ -61,7 +61,7 @@ export type Dictionary = {
     stats: { value: string; label: string }[];
     roles: Role[];
     educationTitle: string;
-    education: { title: string; school: string; period: string; detail: string };
+    education: { title: string; school: string; period: string; detail: string }[];
     languagesTitle: string;
     languages: string[];
   };

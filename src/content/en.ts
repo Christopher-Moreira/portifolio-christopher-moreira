@@ -99,7 +99,7 @@ export const en: Dictionary = {
     stats: [
       { value: "5+", label: "years of experience" },
       { value: "6", label: "roles, from intern to AI Engineer" },
-      { value: "75", label: "certificates with PDF" },
+      { value: "76", label: "certificates with PDF" },
     ],
     roles: [
       {
@@ -187,12 +187,20 @@ export const en: Dictionary = {
       },
     ],
     educationTitle: "Education",
-    education: {
-      title: "B.Sc. in Software Engineering",
-      school: "UNOPAR (Universidade Norte do Paraná)",
-      period: "Feb 2023 – Jun 2026 · completed",
-      detail: "Web and mobile development, relational and non-relational databases, cloud, distributed systems, AI, testing and extension projects.",
-    },
+    education: [
+      {
+        title: "Postgraduate specialization in Software Architecture",
+        school: "UPF (Universidade de Passo Fundo)",
+        period: "Dec 2026 – Sep 2027 · in progress",
+        detail: "360-hour lato sensu specialization in computing and IT.",
+      },
+      {
+        title: "B.Sc. in Software Engineering",
+        school: "UNOPAR (Universidade Norte do Paraná)",
+        period: "Feb 2023 – Jun 2026 · completed",
+        detail: "Web and mobile development, relational and non-relational databases, cloud, distributed systems, AI, testing and extension projects.",
+      },
+    ],
     languagesTitle: "Languages",
     languages: ["Portuguese (native)", "English, advanced (C1)", "Spanish, basic", "German, basic"],
   },
@@ -237,6 +245,7 @@ export const en: Dictionary = {
     ],
     otherTitle: "Courses and events",
     other: [
+      { title: "Workshop: UX/UI in Practice, making real design decisions", issuer: "EBAC", date: "Dec 2026", detail: "4 h", href: "/certificados/ebac-ux-ui-na-pratica.pdf", group: "events" },
       { title: "Workshop: Sharing and Collaboration in Cyber Intelligence", issuer: "Febraban", date: "Apr 2026", detail: "2 h", href: "/certificados/febraban-inteligencia-cibernetica.pdf", group: "events" },
       { title: "Python: introduction, data structures and data analysis", issuer: "UNOPAR · extension", date: "2026", detail: "3 modules · 40 h", files: [{ label: "Intro", href: "/certificados/unopar/introducao-a-linguagem-python.pdf" }, { label: "Data structures", href: "/certificados/unopar/estruturas-de-dados-em-python.pdf" }, { label: "Data analysis", href: "/certificados/unopar/introducao-a-analise-de-dados-com-python.pdf" }], group: "uni" },
       { title: "Spanish Language I to IV", issuer: "UNOPAR · extension", date: "2026", detail: "4 modules · 240 h", files: [{ label: "I", href: "/certificados/unopar/lingua-espanhola-i.pdf" }, { label: "II", href: "/certificados/unopar/lingua-espanhola-ii.pdf" }, { label: "III", href: "/certificados/unopar/lingua-espanhola-iii.pdf" }, { label: "IV", href: "/certificados/unopar/lingua-espanhola-iv.pdf" }], group: "uni" },
