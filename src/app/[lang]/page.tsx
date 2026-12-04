@@ -3,6 +3,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { AccordionItem } from "@/components/accordion";
 import { CopyEmail } from "@/components/copy-email";
 import { ArrowRight, ArrowUpRight, GitHub, LinkedIn } from "@/components/icons";
+import { AsciiPortrait } from "@/components/ascii-portrait";
 import { CertTabs } from "@/components/cert-tabs";
 import { LangSwitch } from "@/components/lang-switch";
 import { ProjectArt } from "@/components/project-art";
@@ -104,9 +105,14 @@ function Nav({ t, lang }: { t: Dictionary["nav"]; lang: Locale }) {
 
 function Hero({ d }: { d: Dictionary }) {
   return (
-    <section className="px-4 pb-10 pt-14 text-center sm:px-6 sm:pb-14 sm:pt-20">
-      <div className="mx-auto max-w-[980px]">
-        <div className="rise mb-8 flex justify-center" style={rise(0, 12)}>
+    <section className="px-4 pb-10 pt-10 text-center sm:px-6 sm:pb-14 sm:pt-16 lg:pt-20">
+      <div className="mx-auto grid max-w-[1100px] items-center gap-8 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-12 lg:text-left">
+      <div className="rise mx-auto w-[min(78vw,300px)] lg:order-2 lg:w-full" style={rise(0, 10)}>
+        <AsciiPortrait labels={d.hero.portrait} />
+      </div>
+      <div className="lg:order-1">
+      <div>
+        <div className="rise mb-8 flex justify-center lg:justify-start" style={rise(0, 12)}>
           <span className="inline-flex items-center gap-2 rounded-full border border-pill-border bg-pill-bg px-3.5 py-1.5 backdrop-blur-sm">
             <span className="relative flex size-2">
               <span className="relative inline-flex size-2 rounded-full bg-positive" />
@@ -115,22 +121,22 @@ function Hero({ d }: { d: Dictionary }) {
           </span>
         </div>
         <h1
-          className="rise text-balance font-bold leading-[0.95] text-primary"
-          style={{ ...rise(80), fontSize: "clamp(2.25rem, 8.5vw + 0.35rem, 5rem)", letterSpacing: "-0.05em" }}
+          className="rise text-balance text-[clamp(2.25rem,8.5vw+0.35rem,5rem)] font-bold leading-[0.95] text-primary lg:text-[3.9rem] xl:text-[4.3rem]"
+          style={{ ...rise(80), letterSpacing: "-0.05em" }}
         >
           {d.hero.titleA}
           <br className="hidden sm:block" /> {d.hero.titleB}
         </h1>
         <p
-          className="rise mx-auto mt-5 max-w-xl leading-[1.35] text-secondary"
+          className="rise mx-auto mt-5 max-w-xl leading-[1.35] text-secondary lg:mx-0"
           style={{ ...rise(160), fontSize: "clamp(16px, 2vw, 20px)", letterSpacing: "-0.02em" }}
         >
           {d.hero.lead}
         </p>
       </div>
-      <div className="rise mt-10" style={rise(240, 18)}>
+      <div className="rise mt-10 lg:max-w-[600px]" style={rise(240, 18)}>
         <CopyEmail email={profile.email} labels={d.copy} />
-        <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
           <a href={profile.links.github} {...ext} className={`${btnPill} px-4 py-2 text-sm`}>
             <GitHub /> GitHub
           </a>
@@ -142,7 +148,9 @@ function Hero({ d }: { d: Dictionary }) {
           </a>
         </div>
       </div>
-      <div className="rise mx-auto mt-14 flex max-w-[980px] flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-border-subtle pt-5" style={rise(320, 10)}>
+      </div>
+      </div>
+      <div className="rise mx-auto mt-14 flex max-w-[1100px] flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-border-subtle pt-5" style={rise(320, 10)}>
         <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">{d.hero.worksWith}</span>
         {coreStack.map((x) => (
           <span key={x} className="text-sm font-medium text-secondary">

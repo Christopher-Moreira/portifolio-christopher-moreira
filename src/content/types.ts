@@ -42,7 +42,7 @@ export type Certificate = {
 export type Dictionary = {
   meta: { title: string; description: string; ogLocale: string };
   nav: { projects: string; career: string; stack: string; certs: string; community: string; faq: string; cta: string; themeLabel: string };
-  hero: { badge: string; titleA: string; titleB: string; lead: string; seeProjects: string; worksWith: string };
+  hero: { badge: string; titleA: string; titleB: string; lead: string; seeProjects: string; worksWith: string; portrait: { alt: string; showPhoto: string; showAscii: string } };
   copy: { copy: string; copied: string; send: string };
   projects: {
     eyebrow: string;

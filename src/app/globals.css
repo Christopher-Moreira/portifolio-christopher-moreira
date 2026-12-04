@@ -263,3 +263,28 @@ body {
   .grid-fade-top::before { animation: none; }
   .acc-body, .acc-answer { transition: none; }
 }
+
+/* Retrato ASCII do topo */
+.ascii-portrait { container-type: inline-size; }
+.ascii-grid {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: calc(100cqw / (var(--cols) * var(--cw)));
+  line-height: var(--lh);
+  white-space: pre;
+  text-align: left;
+  overflow: hidden;
+  user-select: none;
+}
+.ascii-line {
+  display: block;
+  animation: ascii-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(280ms + var(--i) * 22ms);
+}
+@keyframes ascii-in {
+  from { opacity: 0; clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ascii-line { animation: none; }
+}

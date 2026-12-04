@@ -27,6 +27,7 @@ export const pt: Dictionary = {
     lead: "Desenvolvo produtos com IA generativa e sistemas web, do backend ao frontend. Hoje trabalho com agentes LLM, RAG e geração de documentos dentro de um ERP, usando Python, TypeScript, React e AWS.",
     seeProjects: "Ver projetos",
     worksWith: "Stack principal",
+    portrait: { alt: "Retrato de Christopher Moreira", showPhoto: "Ver a foto", showAscii: "Voltar para o ASCII" },
   },
   copy: { copy: "Copiar e-mail", copied: "E-mail copiado", send: "Enviar e-mail" },
   projects: {

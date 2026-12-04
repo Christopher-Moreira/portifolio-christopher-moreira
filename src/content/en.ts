@@ -26,6 +26,7 @@ export const en: Dictionary = {
     lead: "I build generative AI products and web systems, from backend to frontend. Right now I work on LLM agents, RAG and document generation inside an ERP, using Python, TypeScript, React and AWS.",
     seeProjects: "See projects",
     worksWith: "Core stack",
+    portrait: { alt: "Portrait of Christopher Moreira", showPhoto: "Show the photo", showAscii: "Back to ASCII" },
   },
   copy: { copy: "Copy email", copied: "Email copied", send: "Send email" },
   projects: {
