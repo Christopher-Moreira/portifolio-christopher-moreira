@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>.f{fill:#0a0a0a}.s{stroke:#0a0a0a}@media (prefers-color-scheme:dark){.f{fill:#fafafa}.s{stroke:#fafafa}}</style>
+  <rect class="f" x="3" y="3" width="16" height="16" rx="4"/>
+  <rect class="s" x="13" y="13" width="16" height="16" rx="4" fill="none" stroke-width="2.6"/>
+</svg>
